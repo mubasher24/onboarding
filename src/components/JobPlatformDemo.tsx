@@ -278,11 +278,11 @@ export default function JobPlatformDemo() {
 		
 		// Enhanced tour start with retry logic
 		const attemptStart = () => {
-			try {
-				t.start()
-				if (boundedIndex > 0) {
-					setTimeout(() => {
-						try {
+		try {
+			t.start()
+			if (boundedIndex > 0) {
+				setTimeout(() => {
+					try {
 							if ((t as any).goToStepNumber) {
 								(t as any).goToStepNumber(boundedIndex + 1)
 							} else if ((t as any).goToStep) {
@@ -296,10 +296,10 @@ export default function JobPlatformDemo() {
 				setIsLoading(false)
 			} catch (e) {
 				// Retry after brief delay
-				setTimeout(() => {
-					try {
-						t.start()
-						if (boundedIndex > 0) {
+			setTimeout(() => {
+				try {
+					t.start()
+					if (boundedIndex > 0) {
 							setTimeout(() => {
 								try {
 									if ((t as any).goToStepNumber) {
@@ -440,11 +440,11 @@ export default function JobPlatformDemo() {
 				<div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
 					<div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-shadow duration-200">
 						<div className="flex items-center justify-between">
-							<div className="flex items-center">
+						<div className="flex items-center">
 								<div className="p-3 bg-blue-100 rounded-xl">
-									<User className="h-6 w-6 text-blue-600" />
-								</div>
-								<div className="ml-4">
+								<User className="h-6 w-6 text-blue-600" />
+							</div>
+							<div className="ml-4">
 									<p className="text-sm text-gray-600 font-medium">Profile Complete</p>
 									<p className="text-2xl font-bold text-gray-900">{stats.profileComplete}%</p>
 								</div>
@@ -499,7 +499,7 @@ export default function JobPlatformDemo() {
 							<div className="flex items-center justify-between mb-4">
 								<div className="flex items-center space-x-3">
 									<div className="p-2 bg-blue-100 rounded-lg">
-										<User className="h-6 w-6 text-blue-600" />
+									<User className="h-6 w-6 text-blue-600" />
 									</div>
 									<h2 className="text-xl font-semibold text-gray-900">Resume Manager</h2>
 								</div>
@@ -533,9 +533,9 @@ export default function JobPlatformDemo() {
 							<div className="flex items-center justify-between mb-4">
 								<div className="flex items-center space-x-3">
 									<div className="p-2 bg-green-100 rounded-lg">
-										<Search className="h-6 w-6 text-green-600" />
+								<Search className="h-6 w-6 text-green-600" />
 									</div>
-									<h2 className="text-xl font-semibold text-gray-900">Auto Apply</h2>
+								<h2 className="text-xl font-semibold text-gray-900">Auto Apply</h2>
 								</div>
 								{preferencesConfigured && (
 									<div className="flex items-center gap-2 text-green-600">
@@ -573,7 +573,7 @@ export default function JobPlatformDemo() {
 						<div className="tailored-apply bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-200">
 							<div className="flex items-center space-x-3 mb-4">
 								<div className="p-2 bg-purple-100 rounded-lg">
-									<Target className="h-6 w-6 text-purple-600" />
+								<Target className="h-6 w-6 text-purple-600" />
 								</div>
 								<h2 className="text-xl font-semibold text-gray-900">Tailored Apply</h2>
 								<div className="bg-purple-100 text-purple-800 px-2 py-1 rounded-full text-xs font-medium">
@@ -619,7 +619,7 @@ export default function JobPlatformDemo() {
 						<div className="resume-builder bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-200">
 							<div className="flex items-center space-x-3 mb-4">
 								<div className="p-2 bg-orange-100 rounded-lg">
-									<FileText className="h-6 w-6 text-orange-600" />
+								<FileText className="h-6 w-6 text-orange-600" />
 								</div>
 								<h2 className="text-lg font-semibold text-gray-900">Resume Builder</h2>
 							</div>
@@ -644,7 +644,7 @@ export default function JobPlatformDemo() {
 						<div className="cover-letter bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-200">
 							<div className="flex items-center space-x-3 mb-4">
 								<div className="p-2 bg-red-100 rounded-lg">
-									<Mail className="h-6 w-6 text-red-600" />
+								<Mail className="h-6 w-6 text-red-600" />
 								</div>
 								<h2 className="text-lg font-semibold text-gray-900">Cover Letters</h2>
 							</div>
@@ -660,7 +660,7 @@ export default function JobPlatformDemo() {
 						<div className="resume-score bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-200">
 							<div className="flex items-center space-x-3 mb-4">
 								<div className="p-2 bg-yellow-100 rounded-lg">
-									<Star className="h-6 w-6 text-yellow-600" />
+								<Star className="h-6 w-6 text-yellow-600" />
 								</div>
 								<h2 className="text-lg font-semibold text-gray-900">Resume Score</h2>
 							</div>
@@ -689,7 +689,7 @@ export default function JobPlatformDemo() {
 					<div className="analytics bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-200">
 						<div className="flex items-center space-x-3 mb-6">
 							<div className="p-2 bg-indigo-100 rounded-lg">
-								<BarChart3 className="h-6 w-6 text-indigo-600" />
+							<BarChart3 className="h-6 w-6 text-indigo-600" />
 							</div>
 							<h2 className="text-xl font-semibold text-gray-900">Analytics Dashboard</h2>
 						</div>
@@ -701,7 +701,7 @@ export default function JobPlatformDemo() {
 										<div className="p-2 bg-blue-100 rounded-lg">
 											<Briefcase className="h-4 w-4 text-blue-600" />
 										</div>
-										<div>
+								<div>
 											<p className="font-medium text-gray-900">Senior Frontend Developer</p>
 											<p className="text-sm text-gray-600">TechCorp Inc.</p>
 										</div>
@@ -722,8 +722,8 @@ export default function JobPlatformDemo() {
 											<p className="font-medium text-gray-900">React Developer</p>
 											<p className="text-sm text-gray-600">StartupXYZ</p>
 										</div>
-									</div>
-									<div className="text-right">
+								</div>
+								<div className="text-right">
 										<span className="px-2 py-1 text-xs rounded-full bg-blue-100 text-blue-800 font-medium">
 											Applied
 										</span>
@@ -741,7 +741,7 @@ export default function JobPlatformDemo() {
 					<div className="settings-billing bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md transition-all duration-200">
 						<div className="flex items-center space-x-3 mb-6">
 							<div className="p-2 bg-gray-100 rounded-lg">
-								<Settings className="h-6 w-6 text-gray-600" />
+							<Settings className="h-6 w-6 text-gray-600" />
 							</div>
 							<h2 className="text-xl font-semibold text-gray-900">Settings & Account</h2>
 						</div>
@@ -815,7 +815,7 @@ export default function JobPlatformDemo() {
 						Start Tour
 					</button>
 					
-					{completed && (
+				{completed && (
 						<button 
 							onClick={replayTour} 
 							disabled={isLoading}
