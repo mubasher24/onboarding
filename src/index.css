@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@source "./index.html";
+@source "./src/**/*.{ts,tsx}";
+
+/* Intro.js high-contrast overrides */
+.introjs-vordx {
+	background: #ffffff;
+	color: #111827;
+	border: 1px solid #e5e7eb;
+	border-radius: 12px;
+	box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.introjs-tooltip-title {
+	color: #111827;
+	font-weight: 700;
+}
+.introjs-tooltip-text {
+	color: #374151;
+}
+.introjs-button {
+	border-radius: 8px !important;
+	font-weight: 600 !important;
+}
+.introjs-nextbutton, .introjs-donebutton {
+	background-color: #2563eb !important;
+	border-color: #2563eb !important;
+	color: #ffffff !important;
+}
+.introjs-prevbutton {
+	color: #2563eb !important;
+	border-color: #bfdbfe !important;
+	background: #eff6ff !important;
+}
+.introjs-skipbutton {
+	color: #6b7280 !important;
+}
+.introjs-helperLayer.introjs-vordx-highlight {
+	box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.2), 0 0 0 2px #2563eb !important;
+	border-radius: 12px !important;
+}
