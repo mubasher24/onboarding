@@ -2,39 +2,135 @@
 @source "./index.html";
 @source "./src/**/*.{ts,tsx}";
 
-/* Intro.js high-contrast overrides */
+/* Enhanced Intro.js styling for professional appearance */
 .introjs-vordx {
 	background: #ffffff;
 	color: #111827;
 	border: 1px solid #e5e7eb;
-	border-radius: 12px;
-	box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+	border-radius: 16px;
+	box-shadow: 0 25px 50px rgba(0,0,0,0.2), 0 10px 30px rgba(0,0,0,0.1);
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+	max-width: 420px;
+	backdrop-filter: blur(8px);
 }
-.introjs-tooltip-title {
+
+.introjs-vordx .introjs-tooltip-title {
 	color: #111827;
 	font-weight: 700;
+	font-size: 1.125rem;
+	line-height: 1.4;
+	margin-bottom: 8px;
 }
-.introjs-tooltip-text {
+
+.introjs-vordx .introjs-tooltip-text {
 	color: #374151;
+	font-size: 0.9rem;
+	line-height: 1.6;
+	margin-bottom: 20px;
 }
+
 .introjs-button {
-	border-radius: 8px !important;
+	border-radius: 10px !important;
 	font-weight: 600 !important;
+	font-size: 0.875rem !important;
+	padding: 10px 16px !important;
+	transition: all 0.2s ease !important;
+	border: 2px solid transparent !important;
 }
+
 .introjs-nextbutton, .introjs-donebutton {
-	background-color: #2563eb !important;
+	background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
 	border-color: #2563eb !important;
 	color: #ffffff !important;
+	box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3) !important;
 }
+
+.introjs-nextbutton:hover, .introjs-donebutton:hover {
+	background: linear-gradient(135deg, #1d4ed8, #1e40af) !important;
+	transform: translateY(-1px) !important;
+	box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4) !important;
+}
+
 .introjs-prevbutton {
 	color: #2563eb !important;
-	border-color: #bfdbfe !important;
-	background: #eff6ff !important;
+	border-color: #2563eb !important;
+	background: #f8fafc !important;
 }
+
+.introjs-prevbutton:hover {
+	background: #eff6ff !important;
+	transform: translateY(-1px) !important;
+}
+
 .introjs-skipbutton {
 	color: #6b7280 !important;
+	background: transparent !important;
 }
+
+.introjs-skipbutton:hover {
+	color: #374151 !important;
+}
+
 .introjs-helperLayer.introjs-vordx-highlight {
-	box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.2), 0 0 0 2px #2563eb !important;
-	border-radius: 12px !important;
+	box-shadow: 0 0 0 8px rgba(37, 99, 235, 0.15), 0 0 0 3px #2563eb !important;
+	border-radius: 16px !important;
+	transition: all 0.3s ease !important;
+}
+
+.introjs-overlay {
+	background: rgba(0, 0, 0, 0.6) !important;
+	backdrop-filter: blur(2px) !important;
+}
+
+/* Progress bar styling */
+.introjs-progress {
+	background: #e5e7eb !important;
+	border-radius: 8px !important;
+	height: 6px !important;
+}
+
+.introjs-progressbar {
+	background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+	border-radius: 8px !important;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+	.introjs-vordx {
+		max-width: 320px;
+		margin: 0 10px;
+	}
+	
+	.introjs-vordx .introjs-tooltip-title {
+		font-size: 1rem;
+	}
+	
+	.introjs-vordx .introjs-tooltip-text {
+		font-size: 0.85rem;
+	}
+	
+	.introjs-button {
+		padding: 8px 12px !important;
+		font-size: 0.8rem !important;
+	}
+}
+
+/* Custom animations */
+@keyframes pulse-highlight {
+	0%, 100% { 
+		box-shadow: 0 0 0 8px rgba(37, 99, 235, 0.15), 0 0 0 3px #2563eb;
+	}
+	50% { 
+		box-shadow: 0 0 0 12px rgba(37, 99, 235, 0.25), 0 0 0 3px #2563eb;
+	}
+}
+
+.introjs-helperLayer.introjs-vordx-highlight {
+	animation: pulse-highlight 2s ease-in-out infinite;
+}
+
+/* App container styles */
+.app-container {
+	min-height: 100vh;
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 }

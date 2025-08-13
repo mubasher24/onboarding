@@ -1,9 +1,12 @@
 import 'intro.js/minified/introjs.min.css'
 import JobPlatformDemo from './components/JobPlatformDemo'
+import './App.css'
 
 function App() {
 	return (
-		<JobPlatformDemo />
+		<div className="app-container">
+			<JobPlatformDemo />
+		</div>
 	)
 }
 
